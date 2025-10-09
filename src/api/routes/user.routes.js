@@ -30,7 +30,7 @@ router.post('/login', UserController.login);
  * can view their profile.
  */
 
-router.get('/profile',authenticateToken, UserController.getProfile);
+router.get('/profile/:id',authenticateToken, UserController.getProfile);
 
 
 /**
@@ -39,7 +39,7 @@ router.get('/profile',authenticateToken, UserController.getProfile);
  * This route is protected by `authenticateToken` to ensure only a logged-in user
  * can update their profile.
  */
-router.put('/profile-update',authenticateToken, UserController.updateProfile);
+router.put('/profile-update/:id',authenticateToken, UserController.updateProfile);
 
 
 
